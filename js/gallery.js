@@ -102,6 +102,12 @@ previousButton.addEventListener("click", () => showSlide(currentIndex - 1));
 nextButton.addEventListener("click", () => showSlide(currentIndex + 1));
 zoomButton.addEventListener("click", openArtworkDialog);
 closeDialogButton.addEventListener("click", () => artworkDialog.close());
+artworkDialog.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+        event.preventDefault();
+        artworkDialog.close();
+    }
+});
 artworkDialog.addEventListener("click", (event) => {
     if (event.target === artworkDialog) {
         artworkDialog.close();
