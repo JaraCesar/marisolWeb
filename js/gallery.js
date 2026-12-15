@@ -1,41 +1,41 @@
 const slides = [
     {
-        src: "imagenes/Rosa Difuso _0001_stitch.png",
+        src: "imagenes/Rosa Difuso _0001_stitch.jpg",
         alt: "Obra abstracta Rosa Difuso",
         title: "Rosa Difuso"
     },
     {
-        src: "imagenes/Rosa Difuso _0001_stitch_real.png",
+        src: "imagenes/Rosa Difuso _0001_stitch_real.jpg",
         alt: "Obra abstracta Rosa Difuso, versión original",
         title: "Rosa Difuso (versión original)"
     },
     {
-        src: "imagenes/Pintura_NO9_0001_stitch.png",
+        src: "imagenes/Pintura_NO9_0001_stitch.jpg",
         alt: "Pintura número 9 de Marisol Retano Zazueta",
         title: "Pintura No. 9"
     },
     {
-        src: "imagenes/Pintura_NO8_0001_stitch.png",
+        src: "imagenes/Pintura_NO8_0001_stitch.jpg",
         alt: "Pintura número 8 de Marisol Retano Zazueta",
         title: "Pintura No. 8"
     },
     {
-        src: "imagenes/Pintura_NO7_0001_stitch.png",
+        src: "imagenes/Pintura_NO7_0001_stitch.jpg",
         alt: "Pintura número 7 de Marisol Retano Zazueta",
         title: "Pintura No. 7"
     },
     {
-        src: "imagenes/Pintura_NO6_0001_stitch.png",
+        src: "imagenes/Pintura_NO6_0001_stitch.jpg",
         alt: "Pintura número 6 de Marisol Retano Zazueta",
         title: "Pintura No. 6"
     },
     {
-        src: "imagenes/Pintura_NO11_0001_stitch.png",
+        src: "imagenes/Pintura_NO11_0001_stitch.jpg",
         alt: "Pintura número 11 de Marisol Retano Zazueta",
         title: "Pintura No. 11"
     },
     {
-        src: "imagenes/Pintura_NO10_0001_stitch.png",
+        src: "imagenes/Pintura_NO10_0001_stitch.jpg",
         alt: "Pintura número 10 de Marisol Retano Zazueta",
         title: "Pintura No. 10"
     }

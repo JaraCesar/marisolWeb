@@ -315,21 +315,25 @@ body {
 }
 
 .artwork-dialog {
-    position: relative;
+    position: fixed;
+    top: 50%;
+    left: 50%;
     width: min(940px, calc(100vw - 32px));
     max-width: none;
     max-height: calc(100vh - 32px);
+    margin: 0;
     padding: 28px;
     overflow: auto;
     border: 0;
     border-radius: 12px;
-    background: #f6f6f6;
+    background: #b0b8be;
     color: #1a1a1a;
     box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3);
+    transform: translate(-50%, -50%);
 }
 
 .artwork-dialog::backdrop {
-    background: rgba(0, 0, 0, 0.72);
+    background: rgba(48, 62, 76, 0.76);
 }
 
 .artwork-dialog-content {
@@ -367,7 +371,7 @@ body {
 
 .artwork-details dl > div {
     padding-bottom: 8px;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid rgba(26, 26, 26, 0.18);
 }
 
 .artwork-details dt {
