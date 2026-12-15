@@ -115,5 +115,3 @@ artworkDialog.addEventListener("click", (event) => {
 });
 dialogImage.addEventListener("load", updateDialogResolution);
 dialogImage.addEventListener("error", updateDialogResolution);
-
-openArtworkDialog();
