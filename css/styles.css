@@ -5,6 +5,11 @@
     box-sizing: border-box;
 }
 
+:root {
+    --index-background-color: #e5e5e5;
+    --artwork-dialog-opacity: 0.76;
+}
+
 body {
     font-family: 'Inter', sans-serif;
     background-color: #f4f4f5; /* Color de fondo gris claro detrás del lienzo */
@@ -67,7 +72,7 @@ body {
 }
 
 .index-page .portfolio-container {
-    background-color: #ededed;
+    background-color: var(--index-background-color);
 }
 
 /* Navegación principal */
@@ -215,6 +220,7 @@ body {
     align-items: center;
     justify-content: center;
     width: 100%;
+    margin-bottom: 32px;
 }
 
 .image-container {
@@ -330,7 +336,7 @@ body {
     overflow: auto;
     border: 1px solid rgba(255, 255, 255, 0.65);
     border-radius: 12px;
-    background: rgba(224, 224, 224, 0.76);
+    background: rgba(224, 224, 224, var(--artwork-dialog-opacity));
     color: #1a1a1a;
     box-shadow: 0 16px 48px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.65);
     transform: translate(-50%, -50%);
