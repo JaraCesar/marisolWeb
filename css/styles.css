@@ -6,13 +6,13 @@
 }
 
 :root {
-    --index-background-color: #bebebe;
+    --index-background-color: #d8d8d8;
     --artwork-dialog-opacity: 0.56;
 }
 
 body {
     font-family: 'Inter', sans-serif;
-    background-color: #f4f4f5; /* Color de fondo gris claro detrás del lienzo */
+    background-color: #5c5c5c; /* Color de fondo gris claro detrás del lienzo */
     color: #1a1a1a;
     display: flex;
     flex-direction: column;
