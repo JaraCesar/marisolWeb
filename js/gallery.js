@@ -5,9 +5,10 @@ const slides = [
         title: "Rosa Difuso"
     },
     {
-        src: "imagenes/Rosa Difuso _0001_stitch_real.jpg",
+        src: "imagenes/Rosa Difuso _0001_stitch_real_rotated.jpg",
         alt: "Obra abstracta Rosa Difuso, versión original",
-        title: "Rosa Difuso (versión original)"
+        title: "Rosa Difuso (versión original)",
+        objectFit: "contain"
     },
     {
         src: "imagenes/Pintura_NO9_0001_stitch.jpg",
@@ -71,6 +72,7 @@ function showSlide(index) {
     currentIndex = (index + slides.length) % slides.length;
     currentImage.src = slides[currentIndex].src;
     currentImage.alt = slides[currentIndex].alt;
+    currentImage.style.objectFit = slides[currentIndex].objectFit || "cover";
 }
 
 function updateDialogResolution() {
