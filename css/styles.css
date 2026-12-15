@@ -66,6 +66,10 @@ body {
     box-shadow: 0 4px 20px rgba(0,0,0,0.05);
 }
 
+.index-page .portfolio-container {
+    background-color: #ededed;
+}
+
 /* Navegación principal */
 .fluid-container {
     max-width: 100%;
@@ -324,16 +328,18 @@ body {
     margin: 0;
     padding: 28px;
     overflow: auto;
-    border: 0;
+    border: 1px solid rgba(255, 255, 255, 0.65);
     border-radius: 12px;
-    background: #b0b8be;
+    background: rgba(224, 224, 224, 0.76);
     color: #1a1a1a;
-    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.65);
     transform: translate(-50%, -50%);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
 }
 
 .artwork-dialog::backdrop {
-    background: rgba(48, 62, 76, 0.76);
+    background: rgba(35, 35, 35, 0.58);
 }
 
 .artwork-dialog-content {
@@ -360,7 +366,7 @@ body {
 
 .artwork-details h2 {
     margin-bottom: 18px;
-    color: #2c6e9e;
+    color: #53616a;
     font-size: 1.5rem;
 }
 
