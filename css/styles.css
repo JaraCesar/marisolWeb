@@ -106,8 +106,8 @@ body {
     display: flex;
     justify-content: flex-end;
     gap: 20px;
-    font-size: 0.8rem;
-    color: #666;
+    font-size: 1.2rem;
+    color: #000575;
     margin-left: auto;
 }
 
@@ -164,7 +164,7 @@ body {
 
 .hero-copy {
     width: 100%;
-    font-size: 0.8rem;
+    font-size: 1.1rem;
     color: #2c6e9e;
     text-align: left;
 }
